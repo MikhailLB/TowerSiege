@@ -1,0 +1,39 @@
+name: tower_siege
+description: "Tower Siege — swing the crane, stack floors, grow your multiplier and cash out."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  shared_preferences: ^2.3.2
+  google_fonts: ^6.2.1
+  audioplayers: ^6.1.0
+  url_launcher: ^6.3.1
+  webview_flutter: ^4.10.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/gameplay/
+    - assets/ui/
+    - assets/sfx/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon.png"
+  remove_alpha_ios: true
+  background_color_ios: "#7FB5D6"
