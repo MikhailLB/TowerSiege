@@ -1,4 +1,4 @@
-package com.towersiege.tower_siege
+package com.furyvault.towersiegefury
 
 import io.flutter.embedding.android.FlutterActivity
 
