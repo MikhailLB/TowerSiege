@@ -1,7 +1,7 @@
 name: tower_siege
 description: "Tower Siege — swing the crane, stack floors, grow your multiplier and cash out."
 publish_to: 'none'
-version: 1.0.1+3
+version: 1.0.1+4
 
 environment:
   sdk: ^3.5.0
@@ -49,12 +49,9 @@ flutter:
 flutter_launcher_icons:
   android: true
   ios: true
-  image_path: "assets/icon2.png"
+  image_path: "assets/icon1.png"
   remove_alpha_ios: true
-  background_color_ios: "#7FB5D6"
-  # Adaptive icon (Android 8.0+): foreground is the icon itself on a dark plate.
-  # Using the same image for both layers — the safe zone takes ~60% of canvas,
-  # so major content in the center won't be clipped.
-  adaptive_icon_background: "#1E1E20"
-  adaptive_icon_foreground: "assets/icon2.png"
+  background_color_ios: "#55C8FF"
+  adaptive_icon_background: "#55C8FF"
+  adaptive_icon_foreground: "assets/icon1.png"
   min_sdk_android: 21
